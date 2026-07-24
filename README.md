@@ -101,6 +101,21 @@ Install the required libraries using:
 ```bash
 pip install -r requirements.txt
 
-## Dataset
+## Team Members and Contributions
 
-Dataset: https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data
+### Member 1: San Lyyou
+- Performed data cleaning and preprocessing
+- Conducted exploratory data analysis
+- Implemented Linear Regression
+- Evaluated the model using MAE, RMSE, and R²
+
+### Member 2: Va Ratana
+- Implemented Decision Tree Regressor
+- Performed hyperparameter tuning using GridSearchCV
+- Created Decision Tree visualizations
+
+### Member 3: Sue Theara 
+- Implemented Random Forest Regressor
+- Performed hyperparameter tuning using GridSearchCV
+- Created model comparison charts
+- Prepared the final prediction file
